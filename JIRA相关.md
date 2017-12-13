@@ -15,11 +15,11 @@ tool/v1/jiraIssue
         "count": 3,
         "issues": [
             {
-                "key": "FFWORKFLOW-5548",
-                "keyHtml": "FFWORKFLOW-5548",
-                "img": "/secure/viewavatar?size=xsmall&avatarId=10806&avatarType=issuetype",
-                "summary": "imc五期需求",
-                "summaryText": "imc五期需求"
+                "key": "FFWORKFLOW-*",
+                "keyHtml": "FFWORKFLOW-*",
+                "img": "****",
+                "summary": "N期需求",
+                "summaryText": "N期需求"
             }
         ]
     }
