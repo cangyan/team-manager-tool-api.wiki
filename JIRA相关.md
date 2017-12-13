@@ -65,8 +65,26 @@ tool/v1/jiraMember
 
 # jira号查询对应bug信息
 ## 路由
+tool/v1/jiraDetail
 ## 请求
 ### 方法
+`GET`
 ### 参数
+- jira_id string jira id
 ## 响应
+```
+{
+    "status": 200,
+    "message": "created",
+    "data": {
+        "self": "http://jira.ffan.biz/rest/api/2/issue/124256",
+        "key": "FFWORKFLOW-***",
+        "fields": {
+            "issuetype": {}
+        },
+        "status": {},
+        "project": {}
+    }
+}
+```
 
