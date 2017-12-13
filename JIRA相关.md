@@ -83,7 +83,12 @@ tool/v1/jiraDetail
             "issuetype": {}
         },
         "status": {},
-        "project": {}
+        "project": {},
+        "issuelinks": {},
+        "issuetype": {},
+        "creator": {},
+        "reporter": {},
+        "assignee": {}
     }
 }
 ```
